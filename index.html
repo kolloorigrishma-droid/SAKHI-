@@ -1,192 +1,134 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#552a70">
-  <meta name="description" content="SAKHI connects women in India with practical guidance, official support services and emergency contacts.">
-  <title>SAKHI — You Are Not Alone</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SAKHI – Women's Safety & Support Portal</title>
+<meta name="description" content="SAKHI helps women in India find the right helpline, legal right and next step for safety, domestic, workplace, legal, financial and emotional concerns." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="#home" aria-label="SAKHI home">
-        <span class="brand-mark" aria-hidden="true">s</span>
-        <span>sakhi<span class="brand-period">.</span><small>SAFETY &amp; SUPPORT</small></span>
-      </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
-        <span></span><span></span>
-      </button>
-      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
-        <a href="#support">Find support</a>
-        <a href="#how-it-works">How it works</a>
-        <a href="#know-your-rights">Know your rights</a>
-        <a href="#nearby">Nearby help</a>
-      </nav>
-      <a class="header-help" href="#emergency"><span aria-hidden="true">✳</span> Get help now</a>
+<a class="skip" href="#main">Skip to content</a>
+<button id="quickExit" class="quick-exit" aria-label="Quick exit: leave this site immediately">✕ Quick Exit</button>
+
+<header class="nav" role="banner">
+  <a href="#home" class="brand" aria-label="SAKHI home"><span class="logo">❀</span> SAKHI</a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">☰</button>
+  <nav id="navLinks" class="nav-links" aria-label="Main">
+    <a href="#categories">Find Help</a>
+    <a href="#emergency">Emergency</a>
+    <a href="#rights">Your Rights</a>
+    <a href="#steps">Next Steps</a>
+    <a href="#nearby">Nearby</a>
+    <a href="#feedback">Feedback</a>
+    <a href="tel:112" class="btn btn-sos">📞 Call 112</a>
+  </nav>
+</header>
+
+<main id="main">
+<section id="home" class="hero">
+  <div class="hero-text">
+    <p class="eyebrow">SAKHI · Women's Safety & Support Portal</p>
+    <h1>You Are Not Alone</h1>
+    <p class="lead">Whatever you are facing — at home, at work, online or on the street — help exists. SAKHI helps you understand your situation, find the right verified helpline and take the next step, privately.</p>
+    <div class="hero-cta">
+      <a href="tel:112" class="btn btn-sos big">🚨 Emergency: 112</a>
+      <a href="tel:181" class="btn btn-primary big">📞 Women Helpline 181</a>
+      <button class="btn btn-ghost big" data-open-chat>💬 Talk to Sakhi Assistant</button>
     </div>
-  </header>
+    <p class="privacy-note">🔒 No sign-up. No tracking. Nothing you type here is sent to any server.</p>
+  </div>
+  <div class="hero-card" aria-hidden="true">
+    <div class="orb"></div>
+    <div class="hero-quote">“Asking for help is a sign of strength.”</div>
+  </div>
+</section>
 
-  <main id="main">
-    <section class="hero section-wrap" id="home" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="eyebrow-line"></span> A safe place to start</div>
-        <h1 id="hero-title">You are<br>not <span>alone.</span></h1>
-        <p class="hero-intro">Whatever you're facing, there is a way forward. Find clear guidance and trusted support, one step at a time.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#support">Find the right support <span aria-hidden="true">↗</span></a>
-          <a class="button button-light" href="#emergency"><span class="button-heart" aria-hidden="true">♡</span> I need help now</a>
-        </div>
-        <div class="trust-note"><span class="trust-icon" aria-hidden="true">✓</span><span>Private by design <i></i> No account needed</span></div>
-      </div>
-      <div class="hero-art" aria-label="Illustration of a supportive community" role="img">
-        <div class="art-wash"></div>
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="art-sun"></div>
-        <div class="person person-back"><span class="person-hair"></span><span class="person-face"></span><span class="person-body"></span></div>
-        <div class="person person-middle"><span class="person-hair"></span><span class="person-face"></span><span class="person-body"></span></div>
-        <div class="person person-front"><span class="person-hair"></span><span class="person-face"></span><span class="person-body"></span></div>
-        <div class="floating-note note-top"><span>✦</span> You deserve to feel safe</div>
-        <div class="floating-note note-bottom"><span class="note-heart">♡</span> Here for you, always</div>
-        <span class="art-spark spark-one">✳</span><span class="art-spark spark-two">✦</span>
-      </div>
-      <a class="scroll-hint" href="#support" aria-label="Scroll to find support"><span></span> Scroll to explore</a>
-    </section>
+<section id="categories" class="section">
+  <h2>What do you need help with?</h2>
+  <p class="sub">Choose a category to open the Smart Support Finder.</p>
+  <div class="grid cats" id="catGrid"></div>
+</section>
 
-    <section class="emergency-strip" id="emergency" aria-labelledby="emergency-title">
-      <div class="emergency-inner">
-        <div class="emergency-copy">
-          <span class="emergency-icon" aria-hidden="true">!</span>
-          <div><p class="mini-label">NEED IMMEDIATE HELP?</p><h2 id="emergency-title">You can reach out right now.</h2></div>
-        </div>
-        <div class="emergency-links">
-          <a class="emergency-link" href="tel:112"><span class="emergency-number">112</span><span>Emergency response <small>India-wide emergency number</small></span><span class="link-arrow" aria-hidden="true">↗</span></a>
-          <a class="emergency-link" href="tel:181"><span class="emergency-number">181</span><span>Women’s Helpline <small>Availability varies by state / UT</small></span><span class="link-arrow" aria-hidden="true">↗</span></a>
-        </div>
-        <p class="emergency-caveat">If you are in immediate danger, call 112. Calls require phone/network access; local service availability and response may vary. 181 is not active in every area—if it does not connect, try 112 or a local service.</p>
-      </div>
-    </section>
+<section id="finder" class="section finder" aria-live="polite">
+  <h2>Smart Support Finder</h2>
+  <div class="finder-search">
+    <label for="finderInput" class="sr-only">Describe your problem</label>
+    <input id="finderInput" type="text" placeholder="Describe briefly, e.g. 'my boss harasses me' or 'husband hits me'" />
+    <button class="btn btn-primary" id="finderBtn">Find support</button>
+  </div>
+  <div id="finderResult" class="finder-result"><p class="muted">Select a category above or describe your situation to see verified helplines, organisations and guidance.</p></div>
+</section>
 
-    <section class="support-section section-wrap section-space" id="support" aria-labelledby="support-title">
-      <div class="section-heading">
-        <div><p class="eyebrow"><span class="eyebrow-line"></span> Support, made simpler</p><h2 id="support-title">What would you like<br>help with?</h2></div>
-        <p class="section-aside">Choose what feels closest. We’ll show you useful next steps and support options—no details about your situation needed.</p>
-      </div>
-      <div class="category-grid" role="group" aria-label="Support categories">
-        <button class="category-card active" type="button" data-category="safety" aria-pressed="true">
-          <span class="category-icon icon-lilac" aria-hidden="true">♡</span><span class="category-text"><strong>Women's safety</strong><small>Help when you feel unsafe</small></span><span class="card-arrow" aria-hidden="true">↗</span>
-        </button>
-        <button class="category-card" type="button" data-category="domestic" aria-pressed="false">
-          <span class="category-icon icon-peach" aria-hidden="true">⌂</span><span class="category-text"><strong>Domestic violence</strong><small>Support at home or in a relationship</small></span><span class="card-arrow" aria-hidden="true">↗</span>
-        </button>
-        <button class="category-card" type="button" data-category="workplace" aria-pressed="false">
-          <span class="category-icon icon-blue" aria-hidden="true">▤</span><span class="category-text"><strong>Workplace harassment</strong><small>Understand your options at work</small></span><span class="card-arrow" aria-hidden="true">↗</span>
-        </button>
-        <button class="category-card" type="button" data-category="legal" aria-pressed="false">
-          <span class="category-icon icon-yellow" aria-hidden="true">§</span><span class="category-text"><strong>Legal assistance</strong><small>Know where to ask for legal help</small></span><span class="card-arrow" aria-hidden="true">↗</span>
-        </button>
-        <button class="category-card" type="button" data-category="financial" aria-pressed="false">
-          <span class="category-icon icon-green" aria-hidden="true">₹</span><span class="category-text"><strong>Financial support</strong><small>Explore schemes and practical help</small></span><span class="card-arrow" aria-hidden="true">↗</span>
-        </button>
-        <button class="category-card" type="button" data-category="mental" aria-pressed="false">
-          <span class="category-icon icon-pink" aria-hidden="true">☼</span><span class="category-text"><strong>Mental &amp; emotional support</strong><small>Talk to someone about how you feel</small></span><span class="card-arrow" aria-hidden="true">↗</span>
-        </button>
-      </div>
+<section id="emergency" class="section emergency">
+  <h2>Emergency Contacts (India)</h2>
+  <p class="sub">Tap a number to call. <strong>Availability caveat:</strong> numbers marked “varies by state” may route differently or be unavailable in some regions. If one does not connect, dial <strong>112</strong>.</p>
+  <div class="grid em-grid" id="emGrid"></div>
+</section>
 
-      <div class="finder-panel" aria-live="polite">
-        <div class="finder-heading"><div><p class="mini-label">YOUR SUPPORT FINDER</p><h3 id="finder-title">Women's safety</h3></div><span class="verified-label"><span>✓</span> Official info &amp; local search</span></div>
-        <p class="finder-intro" id="finder-intro"></p>
-        <p class="external-note">Some links open external services. Review their privacy information before sharing personal details.</p>
-        <div class="resource-grid" id="resource-results"></div>
-        <div class="guidance-inline"><span class="guidance-icon" aria-hidden="true">✦</span><p><strong>A gentle reminder</strong><span>You can ask for help without having everything figured out. Share only what feels safe to share.</span></p></div>
-      </div>
-    </section>
+<section id="rights" class="section">
+  <h2>Know Your Legal Rights</h2>
+  <p class="sub">General awareness only — not legal advice. Free legal aid is available through Legal Services Authorities (call 15100).</p>
+  <div class="accordion" id="rightsList"></div>
+</section>
 
-    <section class="steps-section" id="how-it-works" aria-labelledby="steps-title">
-      <div class="section-wrap section-space">
-        <div class="section-heading">
-          <div><p class="eyebrow"><span class="eyebrow-line"></span> One step at a time</p><h2 id="steps-title">You don't have to<br>know it all today.</h2></div>
-          <p class="section-aside">Starting can feel hard. Here’s a simple path—take only the steps that feel right and safe for you.</p>
-        </div>
-        <ol class="steps-list">
-          <li><span class="step-number">01</span><span class="step-icon" aria-hidden="true">◉</span><h3>Choose what feels closest</h3><p>Pick a topic above, or browse emergency and nearby services.</p></li>
-          <li><span class="step-number">02</span><span class="step-icon" aria-hidden="true">⌕</span><h3>Explore your options</h3><p>Start with a verified helpline, official organisation, or trusted person.</p></li>
-          <li><span class="step-number">03</span><span class="step-icon" aria-hidden="true">↗</span><h3>Reach out in your own way</h3><p>Call, visit, or read more. You decide what to share and when.</p></li>
-        </ol>
-        <div class="safety-note"><span aria-hidden="true">♡</span><p><strong>Your safety comes first.</strong> If browsing this page could put you at risk, close it and use a safer device when possible. This site does not provide a disguised or one-tap exit.</p></div>
-      </div>
-    </section>
+<section id="steps" class="section">
+  <h2>Step-by-Step: Whom to Approach</h2>
+  <ol class="steps">
+    <li><span>1</span><div><h3>Get safe first</h3><p>If you are in immediate danger, call <a href="tel:112">112</a> or move to a public place. Use the Quick Exit button if someone is watching.</p></div></li>
+    <li><span>2</span><div><h3>Talk to a helpline</h3><p>Call <a href="tel:181">181</a> (Women Helpline) for counselling and referral to police, hospital, legal aid or a One Stop Centre.</p></div></li>
+    <li><span>3</span><div><h3>Keep a record</h3><p>Note dates, messages, photos, medical reports and witnesses. Store copies somewhere the other person cannot access.</p></div></li>
+    <li><span>4</span><div><h3>Reach the right authority</h3><p>Police station (FIR / Zero FIR), Protection Officer (domestic violence), Internal Committee (workplace), Cyber portal (online abuse).</p></div></li>
+    <li><span>5</span><div><h3>Get free legal help</h3><p>District Legal Services Authority provides free lawyers to women. Call <a href="tel:15100">15100</a>.</p></div></li>
+    <li><span>6</span><div><h3>Look after yourself</h3><p>Emotional support matters. Tele-MANAS <a href="tel:14416">14416</a> offers free 24×7 mental health support.</p></div></li>
+  </ol>
+</section>
 
-    <section class="rights-section section-wrap section-space" id="know-your-rights" aria-labelledby="rights-title">
-      <div class="rights-visual"><div class="rights-circle"><span class="rights-mark">§</span><span class="rights-ring"></span><span class="rights-star">✦</span><span class="rights-dot"></span></div><p>Knowledge is a<br>form of care.</p></div>
-      <div class="rights-copy">
-        <p class="eyebrow"><span class="eyebrow-line"></span> Know your rights</p>
-        <h2 id="rights-title">Your rights.<br>Your choices.</h2>
-        <p class="rights-intro">You have the right to seek information, safety, and support. These trusted resources can help you understand what options may be available.</p>
-        <div class="rights-list">
-          <a href="https://nalsa.gov.in/legal-aid/" target="_blank" rel="noopener noreferrer"><span class="rights-list-icon">§</span><span><strong>Free legal aid</strong><small>NALSA explains eligibility and how to apply for legal services.</small></span><span class="link-arrow" aria-hidden="true">↗</span></a>
-          <a href="https://shebox.wcd.gov.in/" target="_blank" rel="noopener noreferrer"><span class="rights-list-icon">▤</span><span><strong>Workplace safety</strong><small>Visit the Government of India SHe-Box portal for workplace sexual harassment complaints.</small></span><span class="link-arrow" aria-hidden="true">↗</span></a>
-          <a href="https://www.indiacode.nic.in/" target="_blank" rel="noopener noreferrer"><span class="rights-list-icon">⌕</span><span><strong>Read Indian laws</strong><small>Search the official India Code database for legislation and legal texts.</small></span><span class="link-arrow" aria-hidden="true">↗</span></a>
-        </div>
-        <p class="disclaimer">General information only—not legal advice. Laws and procedures can change; speak with a qualified legal professional for advice about your situation.</p>
-      </div>
-    </section>
+<section id="nearby" class="section nearby">
+  <h2>Find Support Near You</h2>
+  <p class="sub">Uses your location only inside your browser to open a map search. Your location is never stored or sent to SAKHI.</p>
+  <div class="nearby-controls">
+    <button class="btn btn-primary" id="locBtn">📍 Use my location</button>
+    <span class="or">or</span>
+    <label for="cityInput" class="sr-only">City or area</label>
+    <input id="cityInput" type="text" placeholder="Enter city / area" />
+  </div>
+  <p id="locStatus" class="muted" role="status"></p>
+  <div class="grid near-grid" id="nearGrid"></div>
+</section>
 
-    <section class="nearby-section" id="nearby" aria-labelledby="nearby-title">
-      <div class="section-wrap nearby-inner">
-        <div class="nearby-copy"><p class="eyebrow"><span class="eyebrow-line"></span> Support around you</p><h2 id="nearby-title">Find help<br>close to home.</h2><p>Look up nearby police stations, District Legal Services Authorities, One Stop Centres, or support organisations using your location—or enter a place yourself.</p>
-          <form class="location-form" id="location-form">
-            <label class="sr-only" for="service-type">Service to find</label>
-            <select id="service-type" name="service" aria-label="Service to find">
-              <option value="police station">Police station</option>
-              <option value="District Legal Services Authority">Legal Services Authority</option>
-              <option value="One Stop Centre for women">One Stop Centre</option>
-              <option value="women support organisation">Support organisation</option>
-            </select>
-            <label class="sr-only" for="location-input">City, area or PIN code</label>
-            <input id="location-input" name="location" type="text" autocomplete="postal-code" placeholder="Enter city, area or PIN code">
-            <button type="submit" class="button button-primary">Search <span aria-hidden="true">↗</span></button>
-          </form>
-          <button class="location-button" type="button" id="use-location"><span aria-hidden="true">◎</span> Use my current location</button>
-          <p class="location-status" id="location-status" role="status" aria-live="polite">Your location is used only to open a map search. SAKHI does not collect or store it.</p>
-        </div>
-        <div class="nearby-card">
-          <div class="map-art" aria-hidden="true"><div class="map-road road-one"></div><div class="map-road road-two"></div><div class="map-road road-three"></div><span class="map-pin pin-one">+</span><span class="map-pin pin-two">§</span><span class="map-pin pin-three">♡</span><span class="map-center">◎</span></div>
-          <div class="nearby-card-copy"><span class="verified-label"><span>↗</span> Opens an external map</span><h3>Your search stays yours.</h3><p>Google Maps results are external and may be incomplete. Confirm opening hours, eligibility and contact details directly before visiting.</p></div>
-        </div>
-      </div>
-    </section>
+<section id="feedback" class="section">
+  <h2>Feedback</h2>
+  <p class="sub">Help us improve. <strong>Please don't include your name, phone or personal details.</strong> <span class="demo-tag">Demo: feedback is saved only in this browser</span></p>
+  <form id="feedbackForm" class="feedback">
+    <fieldset class="rating"><legend>How helpful was SAKHI?</legend>
+      <label><input type="radio" name="rating" value="5" required /> 😊 Very</label>
+      <label><input type="radio" name="rating" value="3" /> 🙂 Somewhat</label>
+      <label><input type="radio" name="rating" value="1" /> 😕 Not really</label>
+    </fieldset>
+    <label for="fbText">Suggestions</label>
+    <textarea id="fbText" maxlength="500" rows="4" placeholder="What could be better?"></textarea>
+    <button class="btn btn-primary" type="submit">Submit feedback</button>
+    <p id="fbMsg" role="status" class="muted"></p>
+  </form>
+</section>
+</main>
 
-    <section class="feedback-section section-wrap" id="feedback" aria-labelledby="feedback-title">
-      <div class="feedback-copy"><p class="eyebrow"><span class="eyebrow-line"></span> Help us do better</p><h2 id="feedback-title">A little feedback<br>goes a long way.</h2><p>Was this page easy to use? Your response stays on this device and is not sent to us.</p></div>
-      <form class="feedback-form" id="feedback-form">
-        <fieldset><legend>How helpful was this page?</legend><div class="rating-options">
-          <label><input type="radio" name="rating" value="1" required><span>1</span><small>Not yet</small></label>
-          <label><input type="radio" name="rating" value="2"><span>2</span><small>A little</small></label>
-          <label><input type="radio" name="rating" value="3"><span>3</span><small>Somewhat</small></label>
-          <label><input type="radio" name="rating" value="4"><span>4</span><small>Helpful</small></label>
-          <label><input type="radio" name="rating" value="5"><span>5</span><small>Very helpful</small></label>
-        </div></fieldset>
-        <label class="sr-only" for="feedback-comment">Optional feedback</label>
-        <textarea id="feedback-comment" name="comment" rows="2" maxlength="300" placeholder="Optional: what could we improve? Please don't include personal or sensitive details."></textarea>
-        <div class="feedback-submit"><p id="feedback-status" role="status" aria-live="polite">Feedback is not stored or transmitted.</p><button class="button button-dark" type="submit">Share feedback <span aria-hidden="true">↗</span></button></div>
-      </form>
-    </section>
-  </main>
+<footer class="footer">
+  <p><strong>SAKHI</strong> — information portal. Helpline numbers are official Government of India / national services; verify locally as availability can change. SAKHI is not an emergency service — in danger, call 112.</p>
+</footer>
 
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <a class="brand footer-brand" href="#home" aria-label="SAKHI home"><span class="brand-mark" aria-hidden="true">s</span><span>sakhi<span class="brand-period">.</span><small>SAFETY &amp; SUPPORT</small></span></a>
-      <p>You deserve support. You deserve to feel safe.</p>
-      <div class="footer-links"><a href="#emergency">Emergency help</a><a href="#know-your-rights">Know your rights</a><a href="#feedback">Feedback</a></div>
-      <small class="footer-note">SAKHI is an independent information portal, not an emergency service or government agency. Always confirm details with the service provider.</small>
-    </div>
-  </footer>
+<!-- Chatbot -->
+<button class="chat-fab" id="chatFab" data-open-chat aria-label="Open Sakhi Assistant chat">💬</button>
+<div class="chat" id="chat" role="dialog" aria-label="Sakhi Assistant" aria-hidden="true">
+  <div class="chat-head"><div><strong>Sakhi Assistant</strong><small>AI-style guide · private, runs in your browser</small></div><button id="chatClose" aria-label="Close chat">✕</button></div>
+  <div class="chat-body" id="chatBody" aria-live="polite"></div>
+  <div class="chips" id="chips"></div>
+  <form class="chat-input" id="chatForm"><label for="chatText" class="sr-only">Message</label><input id="chatText" autocomplete="off" placeholder="Tell me what's happening…" /><button class="btn btn-primary" type="submit">Send</button></form>
+</div>
+
+<script src="script.js"></script>
 </body>
 </html>
